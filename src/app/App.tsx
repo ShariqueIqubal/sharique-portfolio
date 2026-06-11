@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { Analytics as VercelAnalytics } from "@vercel/analytics/react";
 import { Navbar } from "./components/navbar";
 import { Hero } from "./components/hero";
 import { Currently } from "./components/currently";
@@ -41,6 +42,7 @@ export default function App() {
         <Contact />
       </main>
       <Footer />
+      <VercelAnalytics />
     </div>
   );
 }
